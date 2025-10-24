@@ -1,0 +1,513 @@
+{
+  "url": "https://www.agile36.com",
+  "domain": "www.agile36.com",
+  "scanned_at": "2025-10-18T06:53:29.137523",
+  "overall_score": 57,
+  "categories": [
+    {
+      "name": "Infrastructure & Technical",
+      "score": 86,
+      "weight": 20,
+      "checks": [
+        {
+          "name": "HTTPS Enabled",
+          "status": "pass",
+          "detail": "Secure HTTPS protocol",
+          "priority": "critical",
+          "impact": "AI models prefer secure sites"
+        },
+        {
+          "name": "robots.txt AI Crawler Access",
+          "status": "pass",
+          "detail": "AI crawlers allowed",
+          "priority": "critical",
+          "impact": "Blocked AI crawlers cannot index your site"
+        },
+        {
+          "name": "llms.txt Present",
+          "status": "pass",
+          "detail": "LLM crawling permission file found",
+          "priority": "critical",
+          "impact": "Without llms.txt, AI models may not crawl your site"
+        },
+        {
+          "name": "sitemap.xml Valid",
+          "status": "pass",
+          "detail": "XML sitemap with 7 URLs",
+          "priority": "high",
+          "impact": "Sitemaps help AI models discover all your content"
+        },
+        {
+          "name": "Mobile-First Design",
+          "status": "pass",
+          "detail": "Viewport meta tag found",
+          "priority": "high",
+          "impact": "AI models prioritize mobile-optimized content"
+        },
+        {
+          "name": "Canonical URLs",
+          "status": "pass",
+          "detail": "Canonical tag: https://www.agile36.com",
+          "priority": "medium",
+          "impact": "Helps AI models identify the preferred URL to cite"
+        },
+        {
+          "name": "Page Weight",
+          "status": "warning",
+          "detail": "108 resources loaded",
+          "priority": "medium",
+          "impact": "Lighter pages are easier for AI crawlers to process"
+        }
+      ]
+    },
+    {
+      "name": "Structured Data",
+      "score": 33,
+      "weight": 25,
+      "checks": [
+        {
+          "name": "Schema.org Markup Present",
+          "status": "pass",
+          "detail": "Found 3 JSON-LD blocks with types: WebSite, LocalBusiness",
+          "priority": "critical",
+          "impact": "Schema markup is the #1 factor for AI citations"
+        },
+        {
+          "name": "JSON-LD Format (Preferred)",
+          "status": "pass",
+          "detail": "Using JSON-LD format",
+          "priority": "critical",
+          "impact": "JSON-LD is preferred by all AI models"
+        },
+        {
+          "name": "Organization Schema",
+          "status": "fail",
+          "detail": "Missing Organization schema - foundation for AI entity recognition",
+          "priority": "critical",
+          "impact": "Organization schema establishes your entity in AI knowledge graphs"
+        },
+        {
+          "name": "Course Schema",
+          "status": "warning",
+          "detail": "No Course schema - recommended for educational content",
+          "priority": "high",
+          "impact": "Course schema helps AI models understand your offerings"
+        },
+        {
+          "name": "Product Schema",
+          "status": "warning",
+          "detail": "No Product schema",
+          "priority": "high",
+          "impact": "Product schema enables AI shopping recommendations"
+        },
+        {
+          "name": "FAQPage Schema",
+          "status": "fail",
+          "detail": "Missing FAQ schema - critical for Q&A citations",
+          "priority": "high",
+          "impact": "FAQ schema is cited heavily by AI models"
+        },
+        {
+          "name": "Review Schema",
+          "status": "warning",
+          "detail": "No Review schema for testimonials",
+          "priority": "medium",
+          "impact": "Reviews add social proof in AI responses"
+        },
+        {
+          "name": "BreadcrumbList Schema",
+          "status": "warning",
+          "detail": "No BreadcrumbList schema",
+          "priority": "medium",
+          "impact": "Helps AI models understand site structure"
+        },
+        {
+          "name": "HowTo Schema",
+          "status": "info",
+          "detail": "No HowTo schema",
+          "priority": "low",
+          "impact": "Useful for instructional content"
+        },
+        {
+          "name": "Person Schema",
+          "status": "info",
+          "detail": "No Person schema for authors",
+          "priority": "low",
+          "impact": "Adds authority to authored content"
+        },
+        {
+          "name": "Open Graph Tags Complete",
+          "status": "pass",
+          "detail": "Found 8 OG tags: og:title, og:description, og:image, og:image:width, og:image:height, og:url, og:site_name, og:type",
+          "priority": "medium",
+          "impact": "OG tags help AI models with entity linking"
+        },
+        {
+          "name": "Twitter Card Tags",
+          "status": "pass",
+          "detail": "Found 4 Twitter Card tags",
+          "priority": "low",
+          "impact": "Improves social sharing metadata"
+        }
+      ]
+    },
+    {
+      "name": "Content Quality & Semantics",
+      "score": 50,
+      "weight": 20,
+      "checks": [
+        {
+          "name": "Header Hierarchy",
+          "status": "fail",
+          "detail": "H1: 2, H2: 5, H3: 9 | Should have exactly 1 H1 and multiple H2s",
+          "priority": "high",
+          "impact": "Proper headers help AI models understand content structure"
+        },
+        {
+          "name": "Question-Based Headers",
+          "status": "warning",
+          "detail": "Found 0 question-style headers (good for conversational AI)",
+          "priority": "medium",
+          "impact": "Question headers align with voice search and AI queries"
+        },
+        {
+          "name": "FAQ Content Present",
+          "status": "fail",
+          "detail": "Found 0 questions on page | Target: 10+ for strong FAQ presence",
+          "priority": "high",
+          "impact": "FAQ content is heavily cited by AI models"
+        },
+        {
+          "name": "Structured Content Blocks",
+          "status": "pass",
+          "detail": "Found 0 tables and 11 lists",
+          "priority": "medium",
+          "impact": "Tables and lists are easy for AI to extract and cite"
+        },
+        {
+          "name": "Sentence Length Consistency",
+          "status": "pass",
+          "detail": "Average: 17.3 words/sentence | Optimal: 15-25 words",
+          "priority": "medium",
+          "impact": "Consistent sentence length improves AI readability"
+        },
+        {
+          "name": "Perplexity Score (Estimated)",
+          "status": "fail",
+          "detail": "Estimated perplexity: 41.4 | Target: <30 for optimal AI readability",
+          "priority": "critical",
+          "impact": "Low perplexity = higher chance of AI citations"
+        },
+        {
+          "name": "Citation-Ready Sentences",
+          "status": "pass",
+          "detail": "Found 13 factual statements with metrics",
+          "priority": "high",
+          "impact": "These sentences are what AI models actually cite"
+        },
+        {
+          "name": "Evidence-Based Claims",
+          "status": "warning",
+          "detail": "Found 0 evidence indicators | Good claims include justification",
+          "priority": "high",
+          "impact": "AI models prefer verifiable, justified claims"
+        },
+        {
+          "name": "Avoids Marketing Hyperbole",
+          "status": "pass",
+          "detail": "Found 4 hyperbolic terms | AI models down-rank unsubstantiated claims",
+          "priority": "medium",
+          "impact": "Factual tone preferred over marketing speak"
+        },
+        {
+          "name": "Content Freshness Metadata",
+          "status": "warning",
+          "detail": "No date metadata - add article:published_time and article:modified_time",
+          "priority": "medium",
+          "impact": "AI models prefer content with clear timestamps"
+        },
+        {
+          "name": "Contextual Internal Linking",
+          "status": "pass",
+          "detail": "Found 59 contextual internal links (multi-word anchors)",
+          "priority": "medium",
+          "impact": "Helps AI models understand topic relationships"
+        },
+        {
+          "name": "Paragraph Length",
+          "status": "pass",
+          "detail": "0 out of 40 paragraphs exceed 120 words",
+          "priority": "low",
+          "impact": "Shorter paragraphs improve token readability"
+        }
+      ]
+    },
+    {
+      "name": "Authority Signals",
+      "score": 43,
+      "weight": 15,
+      "checks": [
+        {
+          "name": "About Page Linked",
+          "status": "pass",
+          "detail": "Found 5 about/company page links",
+          "priority": "high",
+          "impact": "About pages establish credibility"
+        },
+        {
+          "name": "Author Attribution",
+          "status": "warning",
+          "detail": "No author attribution - add author meta tag",
+          "priority": "medium",
+          "impact": "Attributed content is more trustworthy to AI"
+        },
+        {
+          "name": "Publication Dates Visible",
+          "status": "warning",
+          "detail": "Found 0 date indicators on page",
+          "priority": "medium",
+          "impact": "Timestamps add credibility"
+        },
+        {
+          "name": "Review Schema Markup",
+          "status": "info",
+          "detail": "No reviews detected",
+          "priority": "medium",
+          "impact": "Review schema adds social proof to AI responses"
+        },
+        {
+          "name": "Certifications/Partnerships Displayed",
+          "status": "info",
+          "detail": "Found 0 certification/partnership badges",
+          "priority": "medium",
+          "impact": "Credentials strengthen authority"
+        },
+        {
+          "name": "Contact Information Present",
+          "status": "pass",
+          "detail": "Found 2 types of contact information",
+          "priority": "medium",
+          "impact": "Contact info builds trust"
+        },
+        {
+          "name": "Press/Media Mentions",
+          "status": "pass",
+          "detail": "Press mentions found on page",
+          "priority": "low",
+          "impact": "Media coverage adds authority"
+        }
+      ]
+    },
+    {
+      "name": "AI Model Registration",
+      "score": 75,
+      "weight": 10,
+      "checks": [
+        {
+          "name": "RSS Feed Available",
+          "status": "pass",
+          "detail": "RSS feed at https://www.agile36.com/blog-feed.xml",
+          "priority": "medium",
+          "impact": "RSS helps AI platforms discover new content"
+        },
+        {
+          "name": "Perplexity Publisher Verified",
+          "status": "fail",
+          "detail": "Not registered - apply at publisher.perplexity.ai",
+          "priority": "high",
+          "impact": "Perplexity is a major AI search platform"
+        },
+        {
+          "name": "Google Search Console Verified",
+          "status": "pass",
+          "detail": "Google verification found",
+          "priority": "high",
+          "impact": "Required for Google AI features (SGE)"
+        },
+        {
+          "name": "Bing Webmaster Tools Verified",
+          "status": "pass",
+          "detail": "Bing verification found",
+          "priority": "medium",
+          "impact": "Bing powers Copilot AI features"
+        }
+      ]
+    },
+    {
+      "name": "UX & Engagement",
+      "score": 80,
+      "weight": 10,
+      "checks": [
+        {
+          "name": "Mobile Responsive",
+          "status": "pass",
+          "detail": "Viewport configured",
+          "priority": "high",
+          "impact": "Mobile-first indexing is standard"
+        },
+        {
+          "name": "Clear CTAs Present",
+          "status": "pass",
+          "detail": "Found 9 call-to-action elements",
+          "priority": "medium",
+          "impact": "CTAs provide context signals to AI"
+        },
+        {
+          "name": "Multimedia Content",
+          "status": "pass",
+          "detail": "36 images, 3 videos",
+          "priority": "medium",
+          "impact": "Rich media signals quality content"
+        },
+        {
+          "name": "Image Alt Text Coverage",
+          "status": "warning",
+          "detail": "28% of images have alt text (10/36)",
+          "priority": "medium",
+          "impact": "Alt text helps AI understand images"
+        },
+        {
+          "name": "Internal Link Structure",
+          "status": "pass",
+          "detail": "Found 63 internal links",
+          "priority": "medium",
+          "impact": "Internal links show content relationships"
+        }
+      ]
+    }
+  ],
+  "critical_issues": [
+    {
+      "category": "Structured Data",
+      "issue": "Organization Schema",
+      "detail": "Missing Organization schema - foundation for AI entity recognition"
+    },
+    {
+      "category": "Content Quality & Semantics",
+      "issue": "Perplexity Score (Estimated)",
+      "detail": "Estimated perplexity: 41.4 | Target: <30 for optimal AI readability"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "critical",
+      "category": "Structured Data",
+      "issue": "Organization Schema",
+      "detail": "Missing Organization schema - foundation for AI entity recognition",
+      "impact": "Organization schema establishes your entity in AI knowledge graphs",
+      "status": "fail"
+    },
+    {
+      "priority": "critical",
+      "category": "Content Quality & Semantics",
+      "issue": "Perplexity Score (Estimated)",
+      "detail": "Estimated perplexity: 41.4 | Target: <30 for optimal AI readability",
+      "impact": "Low perplexity = higher chance of AI citations",
+      "status": "fail"
+    },
+    {
+      "priority": "high",
+      "category": "Structured Data",
+      "issue": "Course Schema",
+      "detail": "No Course schema - recommended for educational content",
+      "impact": "Course schema helps AI models understand your offerings",
+      "status": "warning"
+    },
+    {
+      "priority": "high",
+      "category": "Structured Data",
+      "issue": "Product Schema",
+      "detail": "No Product schema",
+      "impact": "Product schema enables AI shopping recommendations",
+      "status": "warning"
+    },
+    {
+      "priority": "high",
+      "category": "Structured Data",
+      "issue": "FAQPage Schema",
+      "detail": "Missing FAQ schema - critical for Q&A citations",
+      "impact": "FAQ schema is cited heavily by AI models",
+      "status": "fail"
+    },
+    {
+      "priority": "high",
+      "category": "Content Quality & Semantics",
+      "issue": "Header Hierarchy",
+      "detail": "H1: 2, H2: 5, H3: 9 | Should have exactly 1 H1 and multiple H2s",
+      "impact": "Proper headers help AI models understand content structure",
+      "status": "fail"
+    },
+    {
+      "priority": "high",
+      "category": "Content Quality & Semantics",
+      "issue": "FAQ Content Present",
+      "detail": "Found 0 questions on page | Target: 10+ for strong FAQ presence",
+      "impact": "FAQ content is heavily cited by AI models",
+      "status": "fail"
+    },
+    {
+      "priority": "high",
+      "category": "Content Quality & Semantics",
+      "issue": "Evidence-Based Claims",
+      "detail": "Found 0 evidence indicators | Good claims include justification",
+      "impact": "AI models prefer verifiable, justified claims",
+      "status": "warning"
+    },
+    {
+      "priority": "high",
+      "category": "AI Model Registration",
+      "issue": "Perplexity Publisher Verified",
+      "detail": "Not registered - apply at publisher.perplexity.ai",
+      "impact": "Perplexity is a major AI search platform",
+      "status": "fail"
+    },
+    {
+      "priority": "medium",
+      "category": "Infrastructure & Technical",
+      "issue": "Page Weight",
+      "detail": "108 resources loaded",
+      "impact": "Lighter pages are easier for AI crawlers to process",
+      "status": "warning"
+    },
+    {
+      "priority": "medium",
+      "category": "Structured Data",
+      "issue": "Review Schema",
+      "detail": "No Review schema for testimonials",
+      "impact": "Reviews add social proof in AI responses",
+      "status": "warning"
+    },
+    {
+      "priority": "medium",
+      "category": "Structured Data",
+      "issue": "BreadcrumbList Schema",
+      "detail": "No BreadcrumbList schema",
+      "impact": "Helps AI models understand site structure",
+      "status": "warning"
+    },
+    {
+      "priority": "medium",
+      "category": "Content Quality & Semantics",
+      "issue": "Question-Based Headers",
+      "detail": "Found 0 question-style headers (good for conversational AI)",
+      "impact": "Question headers align with voice search and AI queries",
+      "status": "warning"
+    },
+    {
+      "priority": "medium",
+      "category": "Content Quality & Semantics",
+      "issue": "Content Freshness Metadata",
+      "detail": "No date metadata - add article:published_time and article:modified_time",
+      "impact": "AI models prefer content with clear timestamps",
+      "status": "warning"
+    },
+    {
+      "priority": "medium",
+      "category": "Authority Signals",
+      "issue": "Author Attribution",
+      "detail": "No author attribution - add author meta tag",
+      "impact": "Attributed content is more trustworthy to AI",
+      "status": "warning"
+    }
+  ]
+}
